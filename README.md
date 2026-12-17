@@ -19,13 +19,6 @@ Anything outside the document is answered from general AI knowledge.
 
 ---
 
-## 📸 Preview
-
-> Add a screenshot of your app here. Save it as `assets/screenshot.png`, then replace this line with:
-> `![SkillSage Screenshot](assets/screenshot.png)`
-
----
-
 ## ✨ Features
 
 - 📘 **Answers from the official guide.** Every NSCT answer is grounded in the 76-page guidance document, with page numbers so you can verify it.
@@ -169,7 +162,7 @@ Settings live at the top of `src/rag_chain.py`:
 You can change the model without editing code by adding this to your `.env` file or Streamlit secrets:
 
 ```env
-GROQ_MODEL=your_preferred_groq_model
+GROQ_MODEL=openai/gpt-oss-120b
 ```
 
 Chunk size (1000) and overlap (150) are set in `src/loader.py`. If you replace the PDF, delete the `index_store/` folder so the index is rebuilt.
