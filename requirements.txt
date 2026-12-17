@@ -1,0 +1,8 @@
+streamlit
+groq
+pypdf
+langchain-text-splitters
+faiss-cpu
+fastembed
+numpy
+python-dotenv
